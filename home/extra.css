@@ -50,3 +50,8 @@
 }
 #hx-root .hx-hero-l>h1 .sd-stk{display:inline;margin:0;padding:0;border:0;background:none;box-shadow:none;color:inherit;font:inherit;letter-spacing:inherit;transform:none;animation:none;pointer-events:none;white-space:normal}
 #hx-root .hx-hero-l>h1 .sd-stk::before,#hx-root .hx-hero-l>h1 .sd-stk::after{display:none}
+
+/* Large layout, see the end of home.css */
+#sd-wer .sd-ak h2,#s9-szene .q9-sh h2{font-size:clamp(32px,3.5vw,48px);line-height:1.04;letter-spacing:-.04em}
+@media(min-width:1001px){#sd-wer,#s9-szene{margin-top:128px}#sd-wer .sd-ak,#s9-szene .q9-sh{margin-bottom:32px}.site-footer{margin-top:128px}}
+@media(max-width:700px){#sd-wer,#s9-szene{margin-top:80px}#sd-wer .sd-ak h2,#s9-szene .q9-sh h2{font-size:30px}}
