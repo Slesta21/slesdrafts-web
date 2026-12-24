@@ -1,1 +1,52 @@
 /* Everything on the page that is not in home.css: title, sections below, header, footer. */
+/* Decoration without a job: film grain, light that follows the mouse, dot after headings, scroll ball */
+#sd-korn,#sd-reise,#sd-ball,#sd-gummi,#tab-home .sd-p{display:none}
+#tab-home .sd-kt::before,#tab-home .sd-kt::after{display:none}
+#hx-root{gap:0;padding-bottom:0}
+
+/* One heading size for all sections */
+#sd-wer .sd-ak h2,#s9-szene .q9-sh h2{font-size:32px;font-weight:700;line-height:1.12;letter-spacing:-.03em}
+#sd-wer .sd-ak,#s9-szene .q9-sh{align-items:center;margin-bottom:20px}
+#sd-wer .sd-ak-l>span{display:none}
+#sd-wer{margin:80px 0 0;padding:0;border-top:0}
+#s9-szene{max-width:none;margin:80px 0 0;padding:0}
+
+/* Team comparison: no boxes, only space and hairlines */
+#sd-wer .sdd-a,#sd-wer .sdd-b{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+#sd-wer .sdd-vs{width:auto;height:auto;border:0;background:transparent;color:#a5a5ad;font-size:16px;font-style:normal;font-weight:500;letter-spacing:0;transform:none;text-transform:lowercase}
+#sd-wer .sdd-picks>span{padding:0;border:0;background:transparent}
+#sd-wer .sdd-picks{gap:22px}
+#sd-wer .sdd-tipp{padding:14px 0 0;border:0;border-top:1px solid #262628;border-radius:0;background:transparent}
+#sd-wer .sdd-tipp>svg{display:none}
+#sd-wer .sdd-bt>b{padding:0;border:0;background:transparent;font-size:14px;color:#a5a5ad}
+#sd-wer .sdd-bal{padding:24px 0 0;border:0;border-top:1px solid #262628;border-radius:0;background:transparent;box-shadow:none}
+#sd-wer .sdd-c{border-color:transparent;border-radius:12px;background:transparent}
+#sd-wer .sdd-c.a,#sd-wer .sdd-c.b{background:#fff}
+#sd-wer .sdd-tausch{border:0;background:transparent}
+#sd-wer .sdd-modus{border:0;background:transparent}
+#sd-wer .sdd-modus button.on{background:transparent;color:#fafafa;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+
+#s9-szene .q9-l h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#s9-szene .q9-l h3>span{font-size:14px;font-weight:400;letter-spacing:0;color:#a5a5ad}
+
+/* Header: only the search field and the login keep a shape */
+#topnav#topnav .sd-lang-top.sdb-seg,#topnav#topnav .sd-sph.sdb-seg,#topnav#topnav .topnav-link.sdn-menu-b{border-color:transparent;background:transparent;box-shadow:none}
+
+/* Footer */
+.site-footer{margin-top:80px;padding-top:32px;background:transparent}
+#sd-partner{margin:0 0 32px;padding:0 0 32px;border-bottom:1px solid #1f1f1f;border-radius:0;background:none}
+#sd-partner::before,#sd-partner::after,#sd-partner .wz,#sd-partner .striche,#sd-partner .lab>img{display:none}
+#sd-partner .lab,#sd-partner .unter{font-size:14px;font-weight:500;line-height:1.5;letter-spacing:0;text-transform:none}
+#sd-partner .lab{color:#fafafa}
+#sd-partner .unter{color:#a5a5ad}
+.site-footer .hf-cols h4{font-size:14px;font-weight:600;letter-spacing:0;text-transform:none}
+
+@media(max-width:700px){
+#sd-wer,#s9-szene{margin-top:56px}
+#sd-wer .sdd-tipp{display:none}
+#sd-wer .sd-ak h2,#s9-szene .q9-sh h2{font-size:26px}
+#sd-wer .sd-ak,#s9-szene .q9-sh{flex-direction:row;flex-wrap:nowrap;justify-content:space-between;margin-bottom:16px}
+.site-footer{margin-top:56px}
+}
+#hx-root .hx-hero-l>h1 .sd-stk{display:inline;margin:0;padding:0;border:0;background:none;box-shadow:none;color:inherit;font:inherit;letter-spacing:inherit;transform:none;animation:none;pointer-events:none;white-space:normal}
+#hx-root .hx-hero-l>h1 .sd-stk::before,#hx-root .hx-hero-l>h1 .sd-stk::after{display:none}
