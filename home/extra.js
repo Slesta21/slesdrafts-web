@@ -45,3 +45,28 @@ try{ localStorage.setItem("sd_stil_frage","1"); }catch(e){}
     if(e.target.closest(".w9")&&last<1) scrollTo(0,h.getBoundingClientRect().top+scrollY+weg(h)); else if(e.target.closest(".hx-cta")&&last>.3) scrollTo(0,0); });
   setze();
 })();
+
+/* Floating glass bar on phones: moving highlight, smaller while scrolling down, bent edge in Chromium. */
+(function(){
+  var Direct=MutationObserver.prototype.constructor, bar=null, tropfen=null, karte="", alt=scrollY;
+  function aktiv(){ var b=[].slice.call(bar.querySelectorAll("button")), i=b.findIndex(function(x){ return x.classList.contains("an"); }); tropfen.hidden=i<0; if(i>=0) tropfen.style.setProperty("--kt",i); b.forEach(function(x,n){ if(n===i) x.setAttribute("aria-current","page"); else x.removeAttribute("aria-current"); }); }
+  /* Only Chromium bends the page behind an element. Safari and Firefox say they can and then draw nothing, so CSS.supports is no help. */
+  function kannBiegen(){ var d=navigator.userAgentData; return !!(d&&d.brands&&d.brands.some(function(x){ return x.brand==="Chromium"; })); }
+  /* Displacement map: grey in the middle, red and green push the picture inwards near the edge. */
+  function linse(){ var w=bar.offsetWidth, h=bar.offsetHeight, k=w+"x"+h; if(!w||k===karte) return; karte=k;
+    var c=document.createElement("canvas"), g=c.getContext("2d"); c.width=w; c.height=h;
+    var bild=g.createImageData(w,h), d=bild.data, r=h/2, rand=18;
+    for(var y=0;y<h;y++) for(var x=0;x<w;x++){ var px=x+.5, py=y+.5, mx=Math.max(r,Math.min(w-r,px)), dx=px-mx, dy=py-r, l=Math.sqrt(dx*dx+dy*dy)||1, t=Math.max(0,1-(r-l)/rand), s=l>r?0:t*t, i=(y*w+x)*4;
+      d[i]=128-dx/l*s*127; d[i+1]=128-dy/l*s*127; d[i+2]=128; d[i+3]=255; }
+    g.putImageData(bild,0,0);
+    var alt=document.getElementById("kw9-glas-svg"); if(alt) alt.remove();
+    var box=document.createElement("div"); box.id="kw9-glas-svg"; box.setAttribute("aria-hidden","true"); box.style.cssText="position:absolute;width:0;height:0;overflow:hidden";
+    box.innerHTML='<svg width="0" height="0"><filter id="kw9-glas" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" color-interpolation-filters="sRGB" x="0" y="0" width="'+w+'" height="'+h+'"><feImage href="'+c.toDataURL()+'" x="0" y="0" width="'+w+'" height="'+h+'" preserveAspectRatio="none" result="k"/><feDisplacementMap in="SourceGraphic" in2="k" scale="44" xChannelSelector="R" yChannelSelector="G"/></filter></svg>';
+    document.body.appendChild(box); bar.classList.add("kw9-linse"); }
+  function start(){ var b=document.getElementById("sd-hl"); if(!b||b===bar) return; bar=b; karte="";
+    tropfen=document.createElement("i"); tropfen.className="kw9-tropfen"; tropfen.setAttribute("aria-hidden","true"); bar.insertBefore(tropfen,bar.firstChild);
+    aktiv(); new Direct(aktiv).observe(bar,{subtree:true,attributes:true,attributeFilter:["class"]});
+    if(kannBiegen()){ linse(); new ResizeObserver(linse).observe(bar); } }
+  addEventListener("scroll",function(){ if(!bar) return; var y=Math.max(0,scrollY), d=y-alt; if(y<80){ bar.classList.remove("kw9-klein"); alt=y; } else if(Math.abs(d)>12){ bar.classList.toggle("kw9-klein",d>0); alt=y; } },{passive:true});
+  new Direct(start).observe(document.body,{childList:true}); start();
+})();

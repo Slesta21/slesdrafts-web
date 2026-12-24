@@ -57,3 +57,26 @@
 @media(max-width:700px){#sd-wer,#s9-szene{margin-top:80px}#sd-wer .sd-ak h2,#s9-szene .q9-sh h2{font-size:30px}}
 @media(min-width:1001px){#sd-wer .sd-ak h2,#s9-szene .q9-sh h2{font-size:clamp(48px,5.2vw,76px);letter-spacing:-.055em;line-height:.96}}
 #sd-wer .sd-wer-platz i{border:0;border-radius:0;background:transparent}
+
+/* Floating glass bar on phones. The material works in every browser; extra.js adds the bent edge where the browser can draw it. */
+#sd-hl{left:0;right:0;bottom:max(12px,calc(env(safe-area-inset-bottom,0px) - 6px));width:calc(100% - 28px);max-width:440px;height:64px;margin:0 auto;padding:6px;gap:0;border:0;border-radius:32px;background:rgba(18,18,20,.6);-webkit-backdrop-filter:blur(14px) saturate(1.8);backdrop-filter:blur(14px) saturate(1.8);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.08),0 10px 30px rgba(0,0,0,.45);transform-origin:50% 100%;transition:transform .42s cubic-bezier(.3,1.35,.5,1)}
+#sd-hl.kw9-linse{background:rgba(18,18,20,.5);-webkit-backdrop-filter:url(#kw9-glas) blur(3px) saturate(1.7);backdrop-filter:url(#kw9-glas) blur(3px) saturate(1.7)}
+#sd-hl button{position:relative;z-index:1;flex:1 1 0;flex-direction:column;gap:2px;height:52px;border-radius:26px;background:transparent;color:#e4e4e7;font-size:11px}
+#sd-hl button svg{width:24px;height:24px;padding:0;border-radius:0;background:transparent;transition:transform .32s cubic-bezier(.3,1.35,.5,1)}
+#sd-hl button span{color:inherit;line-height:13px;transition:opacity .2s}
+#sd-hl button.an{background:transparent;color:#fff}
+#sd-hl .kw9-tropfen{position:absolute;z-index:0;left:6px;top:6px;width:calc((100% - 12px)/5);height:52px;border-radius:26px;background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.22),inset 0 1px 0 rgba(255,255,255,.22);transform:translateX(calc(var(--kt,0)*100%));transition:transform .46s cubic-bezier(.3,1.3,.5,1);pointer-events:none}
+#sd-hl .kw9-tropfen[hidden]{display:none}
+#sd-hl.kw9-klein{transform:scale(.88)}
+#sd-hl.kw9-klein button span{opacity:0}
+#sd-hl.kw9-klein button svg{transform:translateY(7px)}
+.klar0 #sd-hl button.an{background:transparent;color:#fff}
+.klar0 #sd-hl button.an svg{background:transparent;color:#fff}
+.klar0 #sd-hl .kw9-tropfen{background:#6d5ef0}
+@media(max-width:1000px){.site-footer{padding-bottom:104px}}
+@media(prefers-reduced-transparency:reduce){#sd-hl,#sd-hl.kw9-linse{background:#161618;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(prefers-contrast:more){#sd-hl,#sd-hl.kw9-linse{background:#0c0c0d;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px #fafafa}}
+@media(prefers-reduced-motion:reduce){#sd-hl,#sd-hl button svg,#sd-hl button span,#sd-hl .kw9-tropfen{transition:none}}
+
+/* Narrowest phones: the header fits, otherwise the whole page gets wider than the screen */
+@media(max-width:340px){#topnav .sd-logo-w{display:none}}
