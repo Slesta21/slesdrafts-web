@@ -1,0 +1,2169 @@
+{
+ "maps": {
+  "o": [
+   "Bounty",
+   "Brawl Ball",
+   "Gem Grab",
+   "Heist",
+   "Hot Zone",
+   "Knockout"
+  ],
+  "m": [
+   [
+    "Belle's Rock",
+    5,
+    [
+     [
+      "THUNDERFROGS",
+      0.574
+     ],
+     [
+      "EDGAR",
+      0.531
+     ],
+     [
+      "DOUG",
+      0.526
+     ],
+     [
+      "PIERCE",
+      0.521
+     ],
+     [
+      "BROCK",
+      0.52
+     ]
+    ]
+   ],
+   [
+    "Bridge Too Far",
+    3,
+    [
+     [
+      "NORI",
+      0.575
+     ],
+     [
+      "8BIT",
+      0.559
+     ],
+     [
+      "COLT",
+      0.547
+     ],
+     [
+      "MELODIE",
+      0.527
+     ],
+     [
+      "ALLI",
+      0.525
+     ]
+    ]
+   ],
+   [
+    "Center Stage",
+    1,
+    [
+     [
+      "ELPRIMO",
+      0.575
+     ],
+     [
+      "EMZ",
+      0.542
+     ],
+     [
+      "EDGAR",
+      0.53
+     ],
+     [
+      "CHESTER",
+      0.528
+     ],
+     [
+      "RICO",
+      0.525
+     ]
+    ]
+   ],
+   [
+    "Double Swoosh",
+    2,
+    [
+     [
+      "SURGE",
+      0.541
+     ],
+     [
+      "TARA",
+      0.538
+     ],
+     [
+      "STARRNOVA",
+      0.529
+     ],
+     [
+      "JANET",
+      0.527
+     ],
+     [
+      "EDGAR",
+      0.527
+     ]
+    ]
+   ],
+   [
+    "Dry Season",
+    0,
+    [
+     [
+      "VINCE",
+      0.571
+     ],
+     [
+      "SURGE",
+      0.545
+     ],
+     [
+      "MRP",
+      0.535
+     ],
+     [
+      "KAZE",
+      0.535
+     ],
+     [
+      "EDGAR",
+      0.528
+     ]
+    ]
+   ],
+   [
+    "Dueling Beetles",
+    4,
+    [
+     [
+      "HANK",
+      0.585
+     ],
+     [
+      "CHUCK",
+      0.584
+     ],
+     [
+      "AMBER",
+      0.534
+     ],
+     [
+      "SURGE",
+      0.527
+     ],
+     [
+      "EMZ",
+      0.525
+     ]
+    ]
+   ],
+   [
+    "Flaring Phoenix",
+    5,
+    [
+     [
+      "EDGAR",
+      0.58
+     ],
+     [
+      "DARRYL",
+      0.55
+     ],
+     [
+      "VINCE",
+      0.545
+     ],
+     [
+      "AMBER",
+      0.53
+     ],
+     [
+      "BROCK",
+      0.529
+     ]
+    ]
+   ],
+   [
+    "Gem Fort",
+    2,
+    [
+     [
+      "SURGE",
+      0.544
+     ],
+     [
+      "ALLI",
+      0.536
+     ],
+     [
+      "JANET",
+      0.534
+     ],
+     [
+      "EDGAR",
+      0.529
+     ],
+     [
+      "ELPRIMO",
+      0.521
+     ]
+    ]
+   ],
+   [
+    "Hard Rock Mine",
+    2,
+    [
+     [
+      "ELPRIMO",
+      0.541
+     ],
+     [
+      "SURGE",
+      0.538
+     ],
+     [
+      "EDGAR",
+      0.531
+     ],
+     [
+      "MORTIS",
+      0.53
+     ],
+     [
+      "SIRIUS",
+      0.527
+     ]
+    ]
+   ],
+   [
+    "Hideout",
+    0,
+    [
+     [
+      "VINCE",
+      0.557
+     ],
+     [
+      "COLT",
+      0.541
+     ],
+     [
+      "BELLE",
+      0.539
+     ],
+     [
+      "AMBER",
+      0.539
+     ],
+     [
+      "SURGE",
+      0.53
+     ]
+    ]
+   ],
+   [
+    "Hot Potato",
+    3,
+    [
+     [
+      "EMZ",
+      0.554
+     ],
+     [
+      "MELODIE",
+      0.553
+     ],
+     [
+      "NORI",
+      0.553
+     ],
+     [
+      "BIBI",
+      0.548
+     ],
+     [
+      "NITA",
+      0.542
+     ]
+    ]
+   ],
+   [
+    "Kaboom Canyon",
+    3,
+    [
+     [
+      "NORI",
+      0.568
+     ],
+     [
+      "COLETTE",
+      0.552
+     ],
+     [
+      "MELODIE",
+      0.546
+     ],
+     [
+      "SURGE",
+      0.532
+     ],
+     [
+      "CHUCK",
+      0.521
+     ]
+    ]
+   ],
+   [
+    "Layer Cake",
+    0,
+    [
+     [
+      "SURGE",
+      0.546
+     ],
+     [
+      "MORTIS",
+      0.526
+     ],
+     [
+      "MRP",
+      0.523
+     ],
+     [
+      "VINCE",
+      0.523
+     ],
+     [
+      "AMBER",
+      0.519
+     ]
+    ]
+   ],
+   [
+    "New Horizons",
+    5,
+    [
+     [
+      "PIERCE",
+      0.539
+     ],
+     [
+      "SPROUT",
+      0.532
+     ],
+     [
+      "SPIKE",
+      0.529
+     ],
+     [
+      "COLT",
+      0.526
+     ],
+     [
+      "EDGAR",
+      0.524
+     ]
+    ]
+   ],
+   [
+    "Open Business",
+    4,
+    [
+     [
+      "HANK",
+      0.595
+     ],
+     [
+      "CHUCK",
+      0.567
+     ],
+     [
+      "SIRIUS",
+      0.55
+     ],
+     [
+      "THUNDERFROGS",
+      0.545
+     ],
+     [
+      "BARLEY",
+      0.542
+     ]
+    ]
+   ],
+   [
+    "Out in the Open",
+    5,
+    [
+     [
+      "VINCE",
+      0.535
+     ],
+     [
+      "AMBER",
+      0.532
+     ],
+     [
+      "PEARL",
+      0.529
+     ],
+     [
+      "SQUEAK",
+      0.525
+     ],
+     [
+      "ANGELO",
+      0.524
+     ]
+    ]
+   ],
+   [
+    "Parallel Plays",
+    4,
+    [
+     [
+      "CHUCK",
+      0.584
+     ],
+     [
+      "HANK",
+      0.555
+     ],
+     [
+      "LOU",
+      0.551
+     ],
+     [
+      "JUJU",
+      0.536
+     ],
+     [
+      "MELODIE",
+      0.526
+     ]
+    ]
+   ],
+   [
+    "Pinball Dreams",
+    1,
+    [
+     [
+      "HANK",
+      0.581
+     ],
+     [
+      "ELPRIMO",
+      0.553
+     ],
+     [
+      "LARRYLAWRIE",
+      0.545
+     ],
+     [
+      "THUNDERFROGS",
+      0.543
+     ],
+     [
+      "MELODIE",
+      0.538
+     ]
+    ]
+   ],
+   [
+    "Ring of Fire",
+    4,
+    [
+     [
+      "CHUCK",
+      0.59
+     ],
+     [
+      "AMBER",
+      0.56
+     ],
+     [
+      "STARRNOVA",
+      0.542
+     ],
+     [
+      "FINX",
+      0.541
+     ],
+     [
+      "MINA",
+      0.538
+     ]
+    ]
+   ],
+   [
+    "Safe Zone",
+    3,
+    [
+     [
+      "CHUCK",
+      0.559
+     ],
+     [
+      "NORI",
+      0.553
+     ],
+     [
+      "MELODIE",
+      0.55
+     ],
+     [
+      "COLETTE",
+      0.543
+     ],
+     [
+      "RICO",
+      0.522
+     ]
+    ]
+   ],
+   [
+    "Shooting Star",
+    0,
+    [
+     [
+      "AMBER",
+      0.573
+     ],
+     [
+      "VINCE",
+      0.547
+     ],
+     [
+      "PIERCE",
+      0.536
+     ],
+     [
+      "SPROUT",
+      0.528
+     ],
+     [
+      "BELLE",
+      0.519
+     ]
+    ]
+   ],
+   [
+    "Sneaky Fields",
+    1,
+    [
+     [
+      "ELPRIMO",
+      0.559
+     ],
+     [
+      "ASH",
+      0.551
+     ],
+     [
+      "THUNDERFROGS",
+      0.534
+     ],
+     [
+      "EMZ",
+      0.526
+     ],
+     [
+      "EDGAR",
+      0.524
+     ]
+    ]
+   ],
+   [
+    "Triple Dribble",
+    1,
+    [
+     [
+      "HANK",
+      0.607
+     ],
+     [
+      "THUNDERFROGS",
+      0.589
+     ],
+     [
+      "ZIGGY",
+      0.556
+     ],
+     [
+      "ELPRIMO",
+      0.545
+     ],
+     [
+      "LOU",
+      0.543
+     ]
+    ]
+   ],
+   [
+    "Undermine",
+    2,
+    [
+     [
+      "EMZ",
+      0.549
+     ],
+     [
+      "SURGE",
+      0.534
+     ],
+     [
+      "JANET",
+      0.532
+     ],
+     [
+      "EDGAR",
+      0.532
+     ],
+     [
+      "MORTIS",
+      0.518
+     ]
+    ]
+   ]
+  ]
+ },
+ "drafts": {
+  "b": {
+   "p": [
+    [
+     "EDGAR",
+     56
+    ],
+    [
+     "GRAY",
+     45
+    ],
+    [
+     "VINCE",
+     47
+    ]
+   ],
+   "v": 40
+  },
+  "f": [
+   {
+    "m": "Hot Potato",
+    "mo": "Heist",
+    "t": [
+     "TTM",
+     "BIG"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "NORI",
+     "LOU"
+    ],
+    "b": [
+     "VINCE",
+     "OTIS",
+     "KAZE"
+    ],
+    "x": [
+     [
+      "COLT",
+      "MELODIE",
+      "GRIFF"
+     ],
+     [
+      "THUNDERFROGS",
+      "COLETTE",
+      "RICO"
+     ]
+    ],
+    "w": [
+     [
+      "CHUCK",
+      70
+     ],
+     [
+      "MAISIE",
+      61
+     ],
+     [
+      "MICO",
+      56
+     ],
+     [
+      "8BIT",
+      68
+     ]
+    ],
+    "z": 0,
+    "e": 1,
+    "r": [
+     2,
+     0
+    ],
+    "k": [
+     54,
+     64,
+     66,
+     68,
+     61
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "mit Nori"
+     ],
+     [
+      "on this map",
+      "with Nori"
+     ]
+    ],
+    "i": "5fdc840850"
+   },
+   {
+    "m": "Ring of Fire",
+    "mo": "Hot Zone",
+    "t": [
+     "BIG",
+     "TTM"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "8BIT",
+     "RUFFS"
+    ],
+    "b": [
+     "SURGE",
+     "JUJU",
+     "COSMO"
+    ],
+    "x": [
+     [
+      "THUNDERFROGS",
+      "LOU",
+      "VINCE"
+     ],
+     [
+      "GRAY",
+      "BERRY",
+      "ALLI"
+     ]
+    ],
+    "w": [
+     [
+      "COLT",
+      42
+     ],
+     [
+      "CHUCK",
+      60
+     ],
+     [
+      "PENNY",
+      40
+     ],
+     [
+      "AMBER",
+      54
+     ]
+    ],
+    "z": 1,
+    "e": 0,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     47,
+     48,
+     48,
+     48,
+     46
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "gegen Cosmo · typische Antwort"
+     ],
+     [
+      "on this map",
+      "vs Cosmo · typical answer"
+     ]
+    ],
+    "i": "e9fa86862d"
+   },
+   {
+    "m": "Hard Rock Mine",
+    "mo": "Gem Grab",
+    "t": [
+     "GOODGAMETEAM",
+     "EFFORT_RESULT"
+    ],
+    "d": "19/12/26",
+    "a": [
+     "MAX",
+     "TARA"
+    ],
+    "b": [
+     "8BIT",
+     "LILY",
+     "CHESTER"
+    ],
+    "x": [
+     [
+      "RICO",
+      "VINCE",
+      "LOU"
+     ],
+     [
+      "SURGE",
+      "KIT",
+      "NORI"
+     ]
+    ],
+    "w": [
+     [
+      "JANET",
+      58
+     ],
+     [
+      "RUFFS",
+      54
+     ],
+     [
+      "MORTIS",
+      49
+     ],
+     [
+      "ALLI",
+      53
+     ]
+    ],
+    "z": 0,
+    "e": 1,
+    "r": [
+     2,
+     1
+    ],
+    "k": [
+     49,
+     52,
+     55,
+     55,
+     56
+    ],
+    "g": [
+     [
+      "oft gepickt",
+      "auf dieser Map"
+     ],
+     [
+      "picked a lot",
+      "on this map"
+     ]
+    ],
+    "i": "d940b11be3"
+   },
+   {
+    "m": "Out in the Open",
+    "mo": "Knockout",
+    "t": [
+     "HK",
+     "TTM"
+    ],
+    "d": "17/12/26",
+    "a": [
+     "COLT",
+     "PIPER"
+    ],
+    "b": [
+     "BELLE",
+     "DOUG",
+     "THUNDERFROGS"
+    ],
+    "x": [
+     [
+      "JAEYONG",
+      "PEARL",
+      "MINA"
+     ],
+     [
+      "ANGELO",
+      "MANDY",
+      "BROCK"
+     ]
+    ],
+    "w": [
+     [
+      "MELODIE",
+      42
+     ],
+     [
+      "VINCE",
+      56
+     ],
+     [
+      "MAX",
+      45
+     ],
+     [
+      "SQUEAK",
+      51
+     ]
+    ],
+    "z": 1,
+    "e": 1,
+    "r": [
+     1,
+     2
+    ],
+    "k": [
+     49,
+     53,
+     54,
+     52,
+     48
+    ],
+    "g": [
+     [
+      "gegen Doug",
+      "auf dieser Map"
+     ],
+     [
+      "vs Doug",
+      "on this map"
+     ]
+    ],
+    "i": "afc4d4729b"
+   },
+   {
+    "m": "Kaboom Canyon",
+    "mo": "Heist",
+    "t": [
+     "TTM",
+     "HK"
+    ],
+    "d": "17/12/26",
+    "a": [
+     "MELODIE",
+     "OTIS"
+    ],
+    "b": [
+     "VINCE",
+     "NORI",
+     "FINX"
+    ],
+    "x": [
+     [
+      "8BIT",
+      "COLETTE",
+      "EMZ"
+     ],
+     [
+      "COLT",
+      "SURGE",
+      "THUNDERFROGS"
+     ]
+    ],
+    "w": [
+     [
+      "PIERCE",
+      54
+     ],
+     [
+      "STARRNOVA",
+      53
+     ],
+     [
+      "PIPER",
+      45
+     ],
+     [
+      "AMBER",
+      57
+     ]
+    ],
+    "z": 3,
+    "e": 1,
+    "r": [
+     2,
+     1
+    ],
+    "k": [
+     52,
+     59,
+     57,
+     52,
+     52
+    ],
+    "g": [
+     [
+      "oft gepickt",
+      "gegen Vince"
+     ],
+     [
+      "picked a lot",
+      "vs Vince"
+     ]
+    ],
+    "i": "f89d318b60"
+   },
+   {
+    "m": "Layer Cake",
+    "mo": "Bounty",
+    "t": [
+     "navas_team",
+     "FC_Martanoz"
+    ],
+    "d": "20/12/26",
+    "a": [
+     "MANDY",
+     "DOUG"
+    ],
+    "b": [
+     "GALE",
+     "GRAY",
+     "GUS"
+    ],
+    "x": [
+     [
+      "COLETTE",
+      "RICO",
+      "LOU"
+     ],
+     [
+      "SURGE",
+      "VINCE",
+      "THUNDERFROGS"
+     ]
+    ],
+    "w": [
+     [
+      "NORI",
+      42
+     ],
+     [
+      "MRP",
+      62
+     ],
+     [
+      "MELODIE",
+      52
+     ],
+     [
+      "AMBER",
+      59
+     ]
+    ],
+    "z": 1,
+    "e": 2,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     51,
+     51,
+     48,
+     48,
+     53
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "gegen Gus"
+     ],
+     [
+      "on this map",
+      "vs Gus"
+     ]
+    ],
+    "i": "ba5ba7aa0b"
+   },
+   {
+    "m": "Open Business",
+    "mo": "Hot Zone",
+    "t": [
+     "ETN_SA",
+     "LOUD"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "GRAY",
+     "FRANK"
+    ],
+    "b": [
+     "CHESTER",
+     "PAM",
+     "JUJU"
+    ],
+    "x": [
+     [
+      "GALE",
+      "THUNDERFROGS",
+      "VINCE"
+     ],
+     [
+      "EMZ",
+      "HANK",
+      "SIRIUS"
+     ]
+    ],
+    "w": [
+     [
+      "AMBER",
+      57
+     ],
+     [
+      "SURGE",
+      55
+     ],
+     [
+      "DRACO",
+      49
+     ],
+     [
+      "EDGAR",
+      45
+     ]
+    ],
+    "z": 0,
+    "e": 2,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     48,
+     49,
+     51,
+     50,
+     51
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "oft gepickt"
+     ],
+     [
+      "on this map",
+      "picked a lot"
+     ]
+    ],
+    "i": "de661f1b7a"
+   },
+   {
+    "m": "Belle's Rock",
+    "mo": "Knockout",
+    "t": [
+     "BIG",
+     "TTM"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "COSMO",
+     "JAEYONG"
+    ],
+    "b": [
+     "MELODIE",
+     "RT",
+     "BROCK"
+    ],
+    "x": [
+     [
+      "MANDY",
+      "VINCE",
+      "THUNDERFROGS"
+     ],
+     [
+      "MINA",
+      "GRAY",
+      "GENE"
+     ]
+    ],
+    "w": [
+     [
+      "ANGELO",
+      46
+     ],
+     [
+      "MORTIS",
+      33
+     ],
+     [
+      "PIPER",
+      43
+     ],
+     [
+      "OLLIE",
+      41
+     ]
+    ],
+    "z": 0,
+    "e": 3,
+    "r": [
+     1,
+     2
+    ],
+    "k": [
+     50,
+     47,
+     46,
+     45,
+     41
+    ],
+    "g": [
+     [
+      "gegen Brock · typische Antwort",
+      "oft gepickt"
+     ],
+     [
+      "vs Brock · typical answer",
+      "picked a lot"
+     ]
+    ],
+    "i": "4354fc22fb"
+   },
+   {
+    "m": "Safe Zone",
+    "mo": "Heist",
+    "t": [
+     "EFFORT_RESULT",
+     "GOODGAMETEAM"
+    ],
+    "d": "19/12/26",
+    "a": [
+     "OTIS",
+     "MELODIE"
+    ],
+    "b": [
+     "COLT",
+     "BYRON",
+     "NORI"
+    ],
+    "x": [
+     [
+      "LOU",
+      "SURGE",
+      "BELLE"
+     ],
+     [
+      "VINCE",
+      "AMBER",
+      "8BIT"
+     ]
+    ],
+    "w": [
+     [
+      "COLETTE",
+      61
+     ],
+     [
+      "MICO",
+      46
+     ],
+     [
+      "ANGELO",
+      54
+     ],
+     [
+      "PENNY",
+      58
+     ]
+    ],
+    "z": 0,
+    "e": 2,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     49,
+     48,
+     56,
+     61,
+     55
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "oft gepickt"
+     ],
+     [
+      "on this map",
+      "picked a lot"
+     ]
+    ],
+    "i": "710ae92617"
+   },
+   {
+    "m": "Triple Dribble",
+    "mo": "Brawl Ball",
+    "t": [
+     "navas_team",
+     "Lightweight"
+    ],
+    "d": "20/12/26",
+    "a": [
+     "COLETTE",
+     "LARRYLAWRIE"
+    ],
+    "b": [
+     "MAX",
+     "HANK",
+     "LOU"
+    ],
+    "x": [
+     [
+      "SURGE",
+      "THUNDERFROGS",
+      "VINCE"
+     ],
+     [
+      "BERRY",
+      "MELODIE",
+      "NORI"
+     ]
+    ],
+    "w": [
+     [
+      "RICO",
+      47
+     ],
+     [
+      "MORTIS",
+      36
+     ],
+     [
+      "SPIKE",
+      50
+     ],
+     [
+      "OTIS",
+      44
+     ]
+    ],
+    "z": 2,
+    "e": 3,
+    "r": [
+     1,
+     2
+    ],
+    "k": [
+     50,
+     50,
+     51,
+     48,
+     44
+    ],
+    "g": [
+     [
+      "oft gepickt",
+      "gegen Max"
+     ],
+     [
+      "picked a lot",
+      "vs Max"
+     ]
+    ],
+    "i": "2cf748b91c"
+   },
+   {
+    "m": "New Horizons",
+    "mo": "Knockout",
+    "t": [
+     "EFFORT_RESULT",
+     "GOODGAMETEAM"
+    ],
+    "d": "19/12/26",
+    "a": [
+     "BROCK",
+     "GRAY"
+    ],
+    "b": [
+     "JAEYONG",
+     "MANDY",
+     "AMBER"
+    ],
+    "x": [
+     [
+      "GENE",
+      "VINCE",
+      "LOU"
+     ],
+     [
+      "ANGELO",
+      "MAX",
+      "EDGAR"
+     ]
+    ],
+    "w": [
+     [
+      "COLT",
+      58
+     ],
+     [
+      "GUS",
+      47
+     ],
+     [
+      "SQUEAK",
+      51
+     ],
+     [
+      "THUNDERFROGS",
+      60
+     ]
+    ],
+    "z": 3,
+    "e": 2,
+    "r": [
+     2,
+     0
+    ],
+    "k": [
+     52,
+     56,
+     58,
+     55,
+     51
+    ],
+    "g": [
+     [
+      "gegen Amber",
+      "auf dieser Map"
+     ],
+     [
+      "vs Amber",
+      "on this map"
+     ]
+    ],
+    "i": "cdb4dd020a"
+   },
+   {
+    "m": "Layer Cake",
+    "mo": "Bounty",
+    "t": [
+     "TE",
+     "HomeLess"
+    ],
+    "d": "17/12/26",
+    "a": [
+     "BROCK",
+     "SURGE"
+    ],
+    "b": [
+     "STU",
+     "SQUEAK",
+     "LOU"
+    ],
+    "x": [
+     [
+      "MANDY",
+      "THUNDERFROGS",
+      "VINCE"
+     ],
+     [
+      "RICO",
+      "MELODIE",
+      "EDGAR"
+     ]
+    ],
+    "w": [
+     [
+      "AMBER",
+      59
+     ],
+     [
+      "MRP",
+      63
+     ],
+     [
+      "NAJIA",
+      56
+     ],
+     [
+      "DOUG",
+      44
+     ]
+    ],
+    "z": 1,
+    "e": 2,
+    "r": [
+     2,
+     0
+    ],
+    "k": [
+     50,
+     51,
+     54,
+     54,
+     55
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "gegen Stu"
+     ],
+     [
+      "on this map",
+      "vs Stu"
+     ]
+    ],
+    "i": "82189dfed5"
+   },
+   {
+    "m": "Kaboom Canyon",
+    "mo": "Heist",
+    "t": [
+     "navas_team",
+     "Lightweight"
+    ],
+    "d": "20/12/26",
+    "a": [
+     "GRIFF",
+     "ANGELO"
+    ],
+    "b": [
+     "BYRON",
+     "NORI",
+     "CHUCK"
+    ],
+    "x": [
+     [
+      "COLT",
+      "8BIT",
+      "COLETTE"
+     ],
+     [
+      "MELODIE",
+      "ALLI",
+      "AMBER"
+     ]
+    ],
+    "w": [
+     [
+      "OTIS",
+      38
+     ],
+     [
+      "PIERCE",
+      44
+     ],
+     [
+      "KAZE",
+      47
+     ],
+     [
+      "VINCE",
+      33
+     ]
+    ],
+    "z": 2,
+    "e": 2,
+    "r": [
+     2,
+     1
+    ],
+    "k": [
+     55,
+     53,
+     55,
+     44,
+     39
+    ],
+    "g": [
+     [
+      "gegen Byron",
+      "mit Griff"
+     ],
+     [
+      "vs Byron",
+      "with Griff"
+     ]
+    ],
+    "i": "fd2c03adf3"
+   },
+   {
+    "m": "Out in the Open",
+    "mo": "Knockout",
+    "t": [
+     "BIG",
+     "HK"
+    ],
+    "d": "20/12/26",
+    "a": [
+     "ANGELO",
+     "BROCK"
+    ],
+    "b": [
+     "NAJIA",
+     "PEARL",
+     "GLOWY"
+    ],
+    "x": [
+     [
+      "MEG",
+      "LILY",
+      "ALLI"
+     ],
+     [
+      "VINCE",
+      "THUNDERFROGS",
+      "MANDY"
+     ]
+    ],
+    "w": [
+     [
+      "EDGAR",
+      55
+     ],
+     [
+      "MAX",
+      53
+     ],
+     [
+      "NANI",
+      44
+     ],
+     [
+      "BONNIE",
+      52
+     ]
+    ],
+    "z": 0,
+    "e": 3,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     51,
+     55,
+     58,
+     55,
+     50
+    ],
+    "g": [
+     [
+      "gegen Najia"
+     ],
+     [
+      "vs Najia"
+     ]
+    ],
+    "i": "ad19401691"
+   },
+   {
+    "m": "Safe Zone",
+    "mo": "Heist",
+    "t": [
+     "LOUD",
+     "ETN_SA"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "KAZE",
+     "MANDY"
+    ],
+    "b": [
+     "VINCE",
+     "EVE",
+     "OTIS"
+    ],
+    "x": [
+     [
+      "BELLE",
+      "RICO",
+      "PENNY"
+     ],
+     [
+      "BROCK",
+      "SPIKE",
+      "ANGELO"
+     ]
+    ],
+    "w": [
+     [
+      "PIPER",
+      50
+     ],
+     [
+      "AMBER",
+      57
+     ],
+     [
+      "COLETTE",
+      54
+     ],
+     [
+      "MELODIE",
+      63
+     ]
+    ],
+    "z": 3,
+    "e": 2,
+    "r": [
+     2,
+     0
+    ],
+    "k": [
+     49,
+     51,
+     48,
+     48,
+     52
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "oft gepickt"
+     ],
+     [
+      "on this map",
+      "picked a lot"
+     ]
+    ],
+    "i": "4e9ed7c556"
+   },
+   {
+    "m": "Layer Cake",
+    "mo": "Bounty",
+    "t": [
+     "HomeLess",
+     "TE"
+    ],
+    "d": "17/12/26",
+    "a": [
+     "KAZE",
+     "GRAY"
+    ],
+    "b": [
+     "MANDY",
+     "SURGE",
+     "HANK"
+    ],
+    "x": [
+     [
+      "ALLI",
+      "BROCK",
+      "EDGAR"
+     ],
+     [
+      "VINCE",
+      "NAJIA",
+      "THUNDERFROGS"
+     ]
+    ],
+    "w": [
+     [
+      "MRP",
+      44
+     ],
+     [
+      "NORI",
+      27
+     ],
+     [
+      "LOU",
+      42
+     ],
+     [
+      "BELLE",
+      41
+     ]
+    ],
+    "z": 0,
+    "e": 3,
+    "r": [
+     1,
+     2
+    ],
+    "k": [
+     47,
+     47,
+     48,
+     40,
+     38
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "oft gepickt"
+     ],
+     [
+      "on this map",
+      "picked a lot"
+     ]
+    ],
+    "i": "0ab10662f9"
+   },
+   {
+    "m": "Dueling Beetles",
+    "mo": "Hot Zone",
+    "t": [
+     "HomeLess",
+     "TE"
+    ],
+    "d": "17/12/26",
+    "a": [
+     "COSMO",
+     "AMBER"
+    ],
+    "b": [
+     "BYRON",
+     "EMZ",
+     "GRAY"
+    ],
+    "x": [
+     [
+      "SURGE",
+      "COLETTE",
+      "SIRIUS"
+     ],
+     [
+      "LOU",
+      "VINCE",
+      "THUNDERFROGS"
+     ]
+    ],
+    "w": [
+     [
+      "CHUCK",
+      55
+     ],
+     [
+      "EDGAR",
+      43
+     ],
+     [
+      "GRIFF",
+      47
+     ],
+     [
+      "BO",
+      52
+     ]
+    ],
+    "z": 0,
+    "e": 2,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     51,
+     49,
+     54,
+     51,
+     47
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "oft gepickt"
+     ],
+     [
+      "on this map",
+      "picked a lot"
+     ]
+    ],
+    "i": "0c0b5aa7c4"
+   },
+   {
+    "m": "Dry Season",
+    "mo": "Bounty",
+    "t": [
+     "ETN_SA",
+     "LOUD"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "GLOWY",
+     "LOU"
+    ],
+    "b": [
+     "BROCK",
+     "GENE",
+     "SQUEAK"
+    ],
+    "x": [
+     [
+      "BELLE",
+      "ANGELO",
+      "RT"
+     ],
+     [
+      "THUNDERFROGS",
+      "VINCE",
+      "NAJIA"
+     ]
+    ],
+    "w": [
+     [
+      "MORTIS",
+      62
+     ],
+     [
+      "ASH",
+      59
+     ],
+     [
+      "BYRON",
+      47
+     ],
+     [
+      "SURGE",
+      60
+     ]
+    ],
+    "z": 0,
+    "e": 1,
+    "r": [
+     2,
+     0
+    ],
+    "k": [
+     49,
+     51,
+     52,
+     56,
+     53
+    ],
+    "g": [
+     [
+      "mit Lou",
+      "oft gepickt"
+     ],
+     [
+      "with Lou",
+      "picked a lot"
+     ]
+    ],
+    "i": "75bb2fe0ae"
+   },
+   {
+    "m": "Open Business",
+    "mo": "Hot Zone",
+    "t": [
+     "EFFORT_RESULT",
+     "GOODGAMETEAM"
+    ],
+    "d": "19/12/26",
+    "a": [
+     "BERRY",
+     "CHUCK"
+    ],
+    "b": [
+     "HANK",
+     "GRAY",
+     "AMBER"
+    ],
+    "x": [
+     [
+      "GRIFF",
+      "LOU",
+      "VINCE"
+     ],
+     [
+      "GRIFF",
+      "NORI",
+      "SURGE"
+     ]
+    ],
+    "w": [
+     [
+      "EMZ",
+      48
+     ],
+     [
+      "SIRIUS",
+      44
+     ],
+     [
+      "LUMI",
+      40
+     ],
+     [
+      "MORTIS",
+      31
+     ]
+    ],
+    "z": 0,
+    "e": 2,
+    "r": [
+     0,
+     2
+    ],
+    "k": [
+     43,
+     39,
+     45,
+     43,
+     37
+    ],
+    "g": [
+     [
+      "gegen Hank · typische Antwort",
+      "gegen Gray"
+     ],
+     [
+      "vs Hank · typical answer",
+      "vs Gray"
+     ]
+    ],
+    "i": "030a12cc79"
+   },
+   {
+    "m": "Hideout",
+    "mo": "Bounty",
+    "t": [
+     "ETN_SA",
+     "LOUD"
+    ],
+    "d": "18/12/26",
+    "a": [
+     "GLOWY",
+     "BYRON"
+    ],
+    "b": [
+     "FANG",
+     "GUS",
+     "NAJIA"
+    ],
+    "x": [
+     [
+      "THUNDERFROGS",
+      "MORTIS",
+      "LEON"
+     ],
+     [
+      "PIPER",
+      "BELLE",
+      "BROCK"
+     ]
+    ],
+    "w": [
+     [
+      "GRAY",
+      48
+     ],
+     [
+      "COLT",
+      56
+     ],
+     [
+      "GENE",
+      42
+     ],
+     [
+      "VINCE",
+      59
+     ]
+    ],
+    "z": 3,
+    "e": 0,
+    "r": [
+     1,
+     2
+    ],
+    "k": [
+     51,
+     52,
+     51,
+     48,
+     48
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "gegen Gus"
+     ],
+     [
+      "on this map",
+      "vs Gus"
+     ]
+    ],
+    "i": "4181b87148"
+   },
+   {
+    "m": "Safe Zone",
+    "mo": "Heist",
+    "t": [
+     "GOODGAMETEAM",
+     "EFFORT_RESULT"
+    ],
+    "d": "19/12/26",
+    "a": [
+     "BROCK",
+     "8BIT"
+    ],
+    "b": [
+     "COLT",
+     "CHUCK",
+     "RICO"
+    ],
+    "x": [
+     [
+      "OTIS",
+      "MAX",
+      "VINCE"
+     ],
+     [
+      "BELLE",
+      "MELODIE",
+      "COLETTE"
+     ]
+    ],
+    "w": [
+     [
+      "NORI",
+      51
+     ],
+     [
+      "MANDY",
+      27
+     ],
+     [
+      "PIERCE",
+      42
+     ],
+     [
+      "SURGE",
+      40
+     ]
+    ],
+    "z": 0,
+    "e": 3,
+    "r": [
+     1,
+     2
+    ],
+    "k": [
+     49,
+     44,
+     45,
+     41,
+     39
+    ],
+    "g": [
+     [
+      "auf dieser Map",
+      "oft gepickt"
+     ],
+     [
+      "on this map",
+      "picked a lot"
+     ]
+    ],
+    "i": "b978554429"
+   }
+  ]
+ }
+}

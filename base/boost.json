@@ -1,0 +1,6 @@
+{
+  "info": "Geboostete Brawler der aktuellen Ranked-Season (fuer alle auf Power 11). Website und Apps lesen diese Datei. bis = UTC-Ende, danach gilt die Liste als leer.",
+  "season_start": "2026-12-17",
+  "bis": "",
+  "brawler": ["EDGAR", "JANET", "SANDY", "PAM", "CLANCY", "DRACO"]
+}

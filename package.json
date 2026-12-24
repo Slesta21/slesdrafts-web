@@ -1,0 +1,1 @@
+{ "name": "slesdrafts-web", "private": true, "scripts": { "start": "node server.js" } }
