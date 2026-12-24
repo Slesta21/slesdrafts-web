@@ -3,7 +3,9 @@
 (function(){
   function put(sel,text){ var e=document.querySelector(sel); if(e&&e.textContent!==text) e.textContent=text; }
   /* The site code rewrites a title that has no .sd-stk[data-i] in it, so the new text sits inside one. */
-  function title(text){ var h=document.querySelector("#hx-root .hx-hero-l>h1"); if(!h||h.textContent===text) return; h.innerHTML='<span class="sd-stk" data-i="0"></span>'; h.firstChild.textContent=text; }
+  function title(text){ var h=document.querySelector("#hx-root .hx-hero-l>h1"); if(!h||h.textContent===text) return; h.innerHTML='<span class="sd-stk" data-i="0"><span class="kw9-zeile"></span></span>'; h.querySelector(".kw9-zeile").textContent=text; breite(); }
+  /* --kb is the width of the title in em. home.css divides the window by it, so every language fits on one line. */
+  function breite(){ var h=document.querySelector("#hx-root .hx-hero-l>h1"), z=h&&h.querySelector(".kw9-zeile"); if(!z||getComputedStyle(z).whiteSpace!=="nowrap") return; var f=parseFloat(getComputedStyle(h).fontSize), b=z.getBoundingClientRect().width; if(f&&b) h.style.setProperty("--kb",(b/f).toFixed(3)); }
   function texts(){
     var P=window._sdP9, T=P&&P.T; if(!T) return;
     title(T("Finde den besten Pick","Find the best pick"));
@@ -18,6 +20,7 @@
   var Direct=MutationObserver.prototype.constructor;
   new Direct(texts).observe(document.body,{childList:true,subtree:true});
   texts();
+  addEventListener("resize",breite); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(breite);
 })();
 
 /* Opening scene: --kp runs from 0 (title in front of the tilted map) to 1 (playable draft). The look is at the end of home.css. */
