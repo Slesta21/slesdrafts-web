@@ -36,10 +36,10 @@ Good to know:
 
 ## How we work
 
-1. New branch, small change, pull request with a before and after screenshot (desktop and mobile).
+1. Fork the repo, make a small change on a new branch, open a pull request with a before and after screenshot (desktop and mobile).
 2. Slesta decides what goes in. Accepted changes are moved into the real site by hand and go live with the next build.
 3. Ask before you start something big.
 
 By opening a pull request you agree that Slesdrafts may use, change and publish your contribution for as long as it wants. You can always show your work as your own. This is a free fan project, there is no pay.
 
-Slesdrafts is unofficial and not endorsed by Supercell. Brawl Stars and its art belong to Supercell. The code here is not open source: please don't publish it or reuse it elsewhere.
+Slesdrafts is unofficial and not endorsed by Supercell. Brawl Stars and its art belong to Supercell. The code is public so you can contribute, but it is not open source: please don't reuse it for another site.
