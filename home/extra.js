@@ -10,7 +10,7 @@
     put("#hx-root .hx-hero-l>p",T("Die Slengine liest Picks und Bans mit und zeigt dir die Siegchance.","Slengine reads the picks and bans and shows your win chance."));
     if(!document.querySelector("#sd-wer.sd-wer-wf")) put("#sd-wer .sd-ak h2",T("Zwei Teams vergleichen","Compare two teams"));
     put(".sd-sph-l",T("Unterstützen","Support"));
-    var sp=document.querySelector(".sd-sph"); if(sp){ var a=T("Slesdrafts unterstützen","Support Slesdrafts"); if(sp.getAttribute("aria-label")!==a){ sp.setAttribute("aria-label",a); sp.title=T("Unterstützen","Support"); } }
+    var sp=document.querySelector(".sd-sph"); if(sp){ sp.style.setProperty("background","transparent","important"); var a=T("Slesdrafts unterstützen","Support Slesdrafts"); if(sp.getAttribute("aria-label")!==a){ sp.setAttribute("aria-label",a); sp.title=T("Unterstützen","Support"); } }
     var lab=document.querySelector("#sd-partner .lab"), n=lab&&[].filter.call(lab.childNodes,function(x){ return x.nodeType===3&&x.data.trim(); })[0], l=T("Offizieller Partner","Official partner"); if(n&&n.data!==l) n.data=l;
     var u=document.querySelector("#sd-partner .unter"), m=u&&u.firstChild; if(m&&m.nodeType===3&&m.data!=="Brawl Stars ") m.data="Brawl Stars ";
   }

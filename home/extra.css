@@ -29,8 +29,8 @@
 #s9-szene .q9-l h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 #s9-szene .q9-l h3>span{font-size:14px;font-weight:400;letter-spacing:0;color:#a5a5ad}
 
-/* Header: only the search field and the login keep a shape */
-#topnav#topnav .sd-lang-top.sdb-seg,#topnav#topnav .sd-sph.sdb-seg,#topnav#topnav .topnav-link.sdn-menu-b{border-color:transparent;background:transparent;box-shadow:none}
+/* Header: only the search field and the login keep a shape. The support button has inline styles, see extra.js. */
+#topnav .sd-lang-top,#topnav .sdn-menu-b{border-color:transparent;background:transparent;box-shadow:none}
 
 /* Footer */
 .site-footer{margin-top:80px;padding-top:32px;background:transparent}
