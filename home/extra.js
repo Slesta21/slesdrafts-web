@@ -1,4 +1,6 @@
 /* Optional small script, runs last on the page. */
+/* No "Which look fits you?" on the first visit: the page starts in the default look, the menu still switches it. */
+try{ localStorage.setItem("sd_stil_frage","1"); }catch(e){}
 /* The title and the team comparison are written by the old site code and redrawn on language change, so their text is set after each redraw. */
 (function(){
   function put(sel,text){ var e=document.querySelector(sel); if(e&&e.textContent!==text) e.textContent=text; }
@@ -26,8 +28,8 @@
 /* Opening scene: --kp runs from 0 (title in front of the tilted map) to 1 (playable draft). The look is at the end of home.css. */
 (function(){
   var gross=matchMedia("(min-width:1001px) and (min-height:680px) and (prefers-reduced-motion:no-preference)"), still=matchMedia("(prefers-reduced-motion:reduce)"), plan=0, last=null, lastHero=null;
-  /* overflow on body stops position:sticky; html still clips sideways */
-  document.body.style.setProperty("overflow","visible","important");
+  /* overflow on body stops position:sticky; html still clips sideways. A rule, not an inline style: the site clears body.style.overflow when it closes a window or changes the section. */
+  var regel=document.createElement("style"); regel.textContent="html body.on-home:not(#u#u#u){overflow:visible!important}"; document.head.appendChild(regel);
   function weg(h){ return h.offsetHeight-innerHeight; }
   function setze(){ plan=0;
     var h=document.querySelector("#hx-root .hx-hero"), b=h&&h.querySelector(".w9-b"); if(!b) return;
