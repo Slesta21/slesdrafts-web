@@ -81,7 +81,9 @@ try{ localStorage.setItem("sd_stil_frage","1"); }catch(e){}
     var steh=function(t,k,n){ var f=P.fig(k); return '<span class="kw9-steh">'+(f?'<span class="kw9-auf" style="--kn:'+n+'">'+f+'</span>':'')+t+'</span>'; };
     name=document.createElement("div"); name.className="kw9-name"; name.setAttribute("aria-hidden","true");
     name.innerHTML="Sl"+steh("es","Shelly",0)+"<i>d"+steh("ra","Spike",1)+"ft"+steh("s","Colt",2)+"</i>";
-    hf.parentNode.insertBefore(name,hf.nextSibling); setze(); }
+    hf.parentNode.insertBefore(name,hf.nextSibling);
+    var T=P.T, ruf=document.createElement("div"); ruf.className="kw9-ruf"; ruf.innerHTML='<h2>'+T("Bereit für den nächsten Draft?","Ready for your next draft?")+'</h2><button type="button" onclick="_engOeffnen()">'+T("Slengine starten","Start Slengine")+'</button>';
+    hf.insertBefore(ruf,hf.firstChild); setze(); }
   new Direct(bau).observe(document.body,{childList:true,subtree:true}); bau();
   addEventListener("scroll",los,{passive:true}); addEventListener("resize",los);
 })();
