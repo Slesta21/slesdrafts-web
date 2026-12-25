@@ -42,4 +42,4 @@ Good to know:
 
 By opening a pull request you agree that Slesdrafts may use, change and publish your contribution for as long as it wants. You can always show your work as your own. This is a free fan project, there is no pay.
 
-Slesdrafts is unofficial and not endorsed by Supercell. Brawl Stars and its art belong to Supercell. The code is public so you can contribute, but it is not open source: please don't reuse it for another site.
+Slesdrafts is unofficial and not endorsed by Supercell. Brawl Stars and its art belong to Supercell. The code is public so you can contribute, but it is not open source: please don't reuse it for another site. See [LICENSE](LICENSE).
