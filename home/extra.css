@@ -139,3 +139,69 @@
 .kw9-name{margin-top:20px}
 }
 @media(max-width:360px){.site-footer .sd-komm>a{flex:1 1 100%}}
+
+/* Other sections: open layout, one title size, no boxes around boxes. Only for the default look, "Bold" keeps its own. */
+#tab-pro:is(body.sd-klar *) .b8-top h2,#tab-pro:is(body.sd-klar *) .cx-kopf>h2,#tab-pro:is(body.sd-klar *) .bn9-h h1,#tab-pro:is(body.sd-klar *) .scx h2,#tab-news:is(body.sd-klar *) .cx-kopf h2,#tab-quiz:is(body.sd-klar *) .gw h1{font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.055em;font-weight:600}
+#tab-news:is(body.sd-klar *) .cx-eb,#tab-about:is(body.sd-klar *) .cx-eb,#tab-news:is(body.sd-klar *) .cx-kopf h2>i,#tab-about:is(body.sd-klar *) .ab2-hero h2 i,#tab-about:is(body.sd-klar *) .ab2-hero::before{display:none}
+
+#tab-pro:is(body.sd-klar *) .b8-f{border:0;border-radius:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .b8-f .b8x-nr{background:transparent;color:#8f8f96;font-size:20px}
+#tab-pro:is(body.sd-klar *) .b8-f .b8x-tx{border:0;background:transparent;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .b8-f .b8x-tx b{font-size:clamp(26px,3.4vw,48px);letter-spacing:-.05em}
+#tab-pro:is(body.sd-klar *) .b8-k{border:0;border-radius:0;background:transparent;box-shadow:none}
+#tab-pro:is(body.sd-klar *) .b8-k .b8x-m{border-radius:14px;overflow:hidden}
+#tab-pro:is(body.sd-klar *) .b8-k .b8x-t{padding-left:0;padding-right:0}
+
+#tab-pro:is(body.sd-klar *) .mmk{border:0;border-radius:0;border-top:1px solid #2a2a2d;background:transparent;box-shadow:none}
+#tab-pro:is(body.sd-klar *) .mmk .mmk-h{background:transparent;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .mmk .mmk-ic,#tab-pro:is(body.sd-klar *) .mmk .mmk-go,#tab-pro:is(body.sd-klar *) .mmk .mmk-t em{background:transparent}
+#tab-pro:is(body.sd-klar *) .mmk .mmk-ic{width:40px;padding:0}
+#tab-pro:is(body.sd-klar *) .mmk .mmk-t b{font-size:clamp(24px,2.3vw,32px);line-height:1.1;letter-spacing:-.04em}
+#tab-pro:is(body.sd-klar *) .mmk .mmk-t em{padding:0;color:#a1a1aa}
+#tab-pro:is(body.sd-klar *) .mmk .mmk-b{padding-left:0;padding-right:0}
+
+#tab-pro:is(body.sd-klar *) .bn9-p{border:0;border-radius:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .bn9-vs{border:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .bn9-n,#tab-pro:is(body.sd-klar *) .q9-du{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+
+#tab-pro:is(body.sd-klar *) .scx-c{border:0;border-top:1px solid #222225;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .scx-c .scx-cm{border:0}
+#tab-pro:is(body.sd-klar *) .scx-c .tg,#tab-pro:is(body.sd-klar *) .scx-c .rg,#tab-pro:is(body.sd-klar *) .scx-c .bns{border:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .scx-k{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .scx-mehr{border:0;background:#fafafa;color:#0a0a0a}
+#tab-pro:is(body.sd-klar *) .scx-mehr i{background:transparent;color:#52525b}
+
+#tab-pro:is(body.sd-klar *) .erx-top,#tab-pro:is(body.sd-klar *) .erx-s,#tab-pro:is(body.sd-klar *) .erx-tr{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .erx-set,#tab-pro:is(body.sd-klar *) .erx-tr .rk{border:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .erx-tr .rk{color:#a1a1aa}
+#tab-pro:is(body.sd-klar *) .erx-top>u,#tab-pro:is(body.sd-klar *) .erx-tr>u{border:0;background:transparent;box-shadow:none}
+#tab-pro:is(body.sd-klar *) .erx-tr>u.g{color:#3ecf8e}
+#tab-pro:is(body.sd-klar *) .erx-tr>u.m,#tab-pro:is(body.sd-klar *) .erx-top>u{color:#fafafa}
+#tab-pro:is(body.sd-klar *) .erx-tr>u.r{color:#ff6b81}
+
+#tab-quiz:is(body.sd-klar *) .gw-pl,#tab-quiz:is(body.sd-klar *) .gw-tg,#tab-quiz:is(body.sd-klar *) .uq-bot{border:0;border-radius:0;background:transparent;box-shadow:none}
+#tab-quiz:is(body.sd-klar *) .gw-tg,#tab-quiz:is(body.sd-klar *) .uq-bot{border-top:1px solid #2a2a2d;padding-left:0;padding-right:0}
+#tab-quiz:is(body.sd-klar *) .gw-pl h2{font-size:clamp(32px,3.7vw,52px);line-height:1.04;letter-spacing:-.05em}
+#tab-quiz:is(body.sd-klar *) .uq-bot-ic{background:transparent}
+
+#tab-news:is(body.sd-klar *) .nw-hero,#tab-about:is(body.sd-klar *) .ab2-hero,#tab-about:is(body.sd-klar *) .ab2-s,#tab-about:is(body.sd-klar *) .ab2-sdz{border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-news:is(body.sd-klar *) .nw-hero,#tab-about:is(body.sd-klar *) .ab2-s,#tab-about:is(body.sd-klar *) .ab2-sdz{border-top:1px solid #2a2a2d}
+#tab-news:is(body.sd-klar *) .nw-z,#tab-about:is(body.sd-klar *) .ab2-z{border:0;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+#tab-news:is(body.sd-klar *) .nw-z b,#tab-about:is(body.sd-klar *) .ab2-z b{font-size:clamp(30px,3.2vw,44px);line-height:1.05;letter-spacing:-.05em}
+#tab-news:is(body.sd-klar *) .nw-ber{border:0;padding:0;color:#a1a1aa}
+#tab-about:is(body.sd-klar *) .ab2-hero h2{font-size:clamp(48px,7.4vw,104px);line-height:.96;letter-spacing:-.06em}
+#tab-about:is(body.sd-klar *) .ab2-k,#tab-about:is(body.sd-klar *) .ab2-s li,#tab-about:is(body.sd-klar *) .ab2-s details{border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-about:is(body.sd-klar *) .ab2-s details{border-top:1px solid #222225}
+#tab-about:is(body.sd-klar *) .ab2-ic{width:28px;height:28px;border:0;background:transparent;justify-items:start}
+#tab-pro:is(body.sd-klar *) .erx-z>div{border:0;background:transparent;padding-left:0}
+#tab-quiz:is(body.sd-klar *) .gw-pl>div:first-child{padding-left:0}
+#tab-settings:is(body.sd-klar *) h1{font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.055em;font-weight:600}
+@media(min-width:901px){
+#tab-pro:is(body.sd-klar *) .b8-fig{gap:40px}
+#tab-pro:is(body.sd-klar *) .mmk-grid{gap:56px 48px}
+#tab-quiz:is(body.sd-klar *) .gw-pl{border-radius:14px}
+}
+@media(max-width:900px){
+#topnav .sd-lang-top .sd-fl,#topnav .sd-lang-top::after{display:none}
+#topnav .sd-lang-top>span{display:block}
+}
