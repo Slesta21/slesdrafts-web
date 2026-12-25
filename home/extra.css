@@ -73,7 +73,7 @@
 .klar0 #sd-hl button.an{background:transparent;color:#fff}
 .klar0 #sd-hl button.an svg{background:transparent;color:#fff}
 .klar0 #sd-hl .kw9-tropfen{background:#6d5ef0}
-@media(max-width:1000px){.site-footer{padding-bottom:104px}}
+@media(max-width:1000px){.site-footer{padding-bottom:20px}}
 @media(prefers-reduced-transparency:reduce){#sd-hl,#sd-hl.kw9-linse{background:#161618;-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media(prefers-contrast:more){#sd-hl,#sd-hl.kw9-linse{background:#0c0c0d;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px #fafafa}}
 @media(prefers-reduced-motion:reduce){#sd-hl,#sd-hl button svg,#sd-hl button span,#sd-hl .kw9-tropfen{transition:none}}
