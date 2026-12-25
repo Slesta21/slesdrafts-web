@@ -97,3 +97,33 @@ try{ localStorage.setItem("sd_stil_frage","1"); }catch(e){}
     _simngBanCache=_simngRecoCache=null; renderSim();
   },900);
 })();
+
+/* Search on phones: a result reacts on press and closes the panel, so the click that follows landed on whatever was underneath. Swallow that one click. */
+(function(){
+  var bis=0;
+  document.addEventListener("pointerdown",function(e){ bis=e.target.closest&&e.target.closest("#nav-search-dd")?Date.now()+700:0; },true);
+  window.addEventListener("click",function(e){ if(Date.now()<bis&&e.isTrusted&&!e.target.closest("#nav-search-dd,#sd-such")){ bis=0; e.preventDefault(); e.stopImmediatePropagation(); } },true);
+})();
+
+/* Plans: the empty state replaces the whole workspace, list included, so the first saved plan had nowhere to appear. Keep the workspace and put it back. */
+(function(){
+  var Direct=MutationObserver.prototype.constructor, weg=null, main=null;
+  function zurueck(){ if(!weg||!main||!main.querySelector(".pl-leer")||typeof dpData==="undefined"||!dpData.length) return;
+    main.classList.remove("pl-leer-box"); main.replaceChildren.apply(main,weg); weg=null; dpRender(); }
+  new Direct(function(l){ l.forEach(function(m){ var n=[].slice.call(m.removedNodes); if(n.some(function(x){ return x.id==="dp-grid-wrap"||x.querySelector&&x.querySelector("#dp-grid-wrap"); })&&m.target.isConnected){ weg=n; main=m.target; } }); if(weg) zurueck(); })
+    .observe(document.body,{childList:true,subtree:true});
+})();
+
+/* Back button: the site replaces the history entry when the section changes, so Back left the page. Add an entry for every section the visitor opens. */
+(function(){
+  var klick=0, zurueck=0, alt=window.showTab; if(typeof alt!=="function") return;
+  function offen(){ var v=document.querySelector(".section.visible"); return v?v.id.slice(4):""; }
+  function merke(t){ history.replaceState(Object.assign({},history.state,{kwTab:t}),""); }
+  window.showTab=function(n){ var von=offen(), e=window.event, r;
+    if(!von||n===von||Date.now()-klick>1500||Date.now()<zurueck||e&&/^(popstate|hashchange)$/.test(e.type)) return alt.apply(this,arguments);
+    klick=0; merke(von); history.pushState(null,"",location.href); r=alt.apply(this,arguments);
+    setTimeout(function(){ var t=offen(); if(t!==von) merke(t); },60); return r; };
+  for(var k in alt) window.showTab[k]=alt[k];
+  ["pointerdown","click","keydown"].forEach(function(t){ addEventListener(t,function(e){ if(e.isTrusted) klick=Date.now(); },true); });
+  addEventListener("popstate",function(e){ zurueck=Date.now()+600; var t=e.state&&e.state.kwTab; if(t&&t!==offen()) showTab(t,document.getElementById("tab-btn-"+t)); });
+})();
