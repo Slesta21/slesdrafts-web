@@ -205,3 +205,55 @@
 #topnav .sd-lang-top .sd-fl,#topnav .sd-lang-top::after{display:none}
 #topnav .sd-lang-top>span{display:block}
 }
+
+/* Teams & players: open lists. Every group has a heading, so the type label on each row is hidden. */
+#tab-pro:is(body.sd-klar *) .se-g{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding:22px 0 0}
+#tab-pro:is(body.sd-klar *) .se-g .se-gh{padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .se-g .se-gh h4{font-size:clamp(24px,2.3vw,32px);line-height:1.1;letter-spacing:-.04em;font-weight:600}
+#tab-pro:is(body.sd-klar *) .se-g .se-gh h4::after{content:none}
+#tab-pro:is(body.sd-klar *) .se-g .se-r{padding-left:0;padding-right:0;border-radius:0}
+#tab-pro:is(body.sd-klar *) .se-g .se-r+.se-r{border-top:1px solid #1c1c1f}
+#tab-pro:is(body.sd-klar *) .se-g .se-av{border:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .se-g .se-k{display:none}
+#tab-pro:is(body.sd-klar *) .se-g .se-t b{font-size:17px}
+#tab-pro:is(body.sd-klar *) .se-g .se-wr{font-size:17px}
+#tab-pro:is(body.sd-klar *) .se-such{border:0;border-bottom:1px solid #52525b;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .se-such:focus-within{border-bottom-color:#fafafa}
+#tab-pro:is(body.sd-klar *) .se-tabs button:not(.on){background:transparent}
+
+/* Guess the winner, one set: two teams around the map, no boxes. The button carries the hover state. */
+#tab-quiz:is(body.sd-klar *) .gw-seite{border-color:transparent;border-radius:0;background:transparent;box-shadow:none;padding:0}
+#tab-quiz:is(body.sd-klar *) .gw-seite .gw-tm b{font-size:clamp(28px,3.7vw,52px);line-height:1;letter-spacing:-.05em}
+#tab-quiz:is(body.sd-klar *) .gw-m figure{background:transparent}
+#tab-quiz:is(body.sd-klar *) .gw-track li:not(.wa):not(.wb):not(.lauf){background:transparent}
+#tab-quiz:is(body.sd-klar *) .gw-seite:focus-visible{outline:2px solid #fafafa;outline-offset:8px}
+@media(min-width:901px){
+#tab-pro:is(body.sd-klar *) .se-grid{gap:56px 48px}
+#tab-quiz:is(body.sd-klar *) .gw-b{grid-template-columns:minmax(0,1fr) 300px minmax(0,1fr);gap:40px;margin-top:20px}
+#tab-quiz:is(body.sd-klar *) .tipp .gw-seite{justify-content:space-between}
+}
+@media(max-width:900px){
+#tab-quiz:is(body.sd-klar *) .gw-seite.b{border-top:1px solid #2a2a2d;padding-top:20px}
+#tab-quiz:is(body.sd-klar *) .gw-b{gap:20px}
+#tab-pro:is(body.sd-klar *) .se-grid{gap:40px}
+}
+
+/* Team, player, brawler and map profiles */
+#tab-pro:is(body.sd-klar *) .se-gh{margin-left:0;margin-right:0}
+#tab-pro:is(body.sd-klar *) .q9-h{border:0;border-radius:0;background:transparent;box-shadow:none}
+#tab-pro:is(body.sd-klar *) .q9-h .b9-mu{display:none}
+#tab-pro:is(body.sd-klar *) .q9-h .q9-hk{padding-left:0}
+#tab-pro:is(body.sd-klar *) .q9-h .q9-zur{left:0;margin-left:0;padding-left:0}
+#tab-pro:is(body.sd-klar *) .q9-h h1{font-size:clamp(36px,7.4vw,104px);line-height:.96;letter-spacing:-.06em;font-weight:600}
+#tab-pro:is(body.sd-klar *) .q9-h .q9-kz{background:transparent;border-color:#2a2a2d}
+#tab-pro:is(body.sd-klar *) .q9-h .q9-kz>div{border-color:transparent}
+#tab-pro:is(body.sd-klar *) .q9-h .q9-kz>div:first-child{padding-left:0}
+#tab-pro:is(body.sd-klar *) .q9-tabs{border:0;border-top:1px solid #2a2a2d;border-radius:0;box-shadow:none;background:transparent;padding-left:0}
+#tab-pro:is(body.sd-klar *) .q9-ka>button,#tab-pro:is(body.sd-klar *) .q9-top3>.q9-tk,#tab-pro:is(body.sd-klar *) .q9-ms>.q9-m{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none}
+#tab-pro:is(body.sd-klar *) .q9-top3>.q9-tk{padding-left:0}
+#tab-pro:is(body.sd-klar *) .q9-ms>.q9-m .q9-mb{border-radius:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .q9-top3>.q9-tk u{left:0}
+#tab-quiz:is(body.sd-klar *) .gw-seite .gw-tm b{line-height:1.1}
+@media(max-width:900px){#tab-quiz:is(body.sd-klar *) .gw-b:not(.tipp) .gw-seite .gw-tm b{font-size:22px}}
+@media(min-width:901px){#tab-quiz:is(body.sd-klar *) .gw-b:not(.tipp) .gw-seite .gw-tm b{font-size:clamp(20px,2.5vw,36px)}}
+@media(max-width:359px){#topnav .tn-logo{max-width:80px;height:auto;object-fit:contain}}
