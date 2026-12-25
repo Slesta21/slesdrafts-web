@@ -257,3 +257,134 @@
 @media(max-width:900px){#tab-quiz:is(body.sd-klar *) .gw-b:not(.tipp) .gw-seite .gw-tm b{font-size:22px}}
 @media(min-width:901px){#tab-quiz:is(body.sd-klar *) .gw-b:not(.tipp) .gw-seite .gw-tm b{font-size:clamp(20px,2.5vw,36px)}}
 @media(max-width:359px){#topnav .tn-logo{max-width:80px;height:auto;object-fit:contain}}
+
+/* Plans, scouting, random, history, duels */
+#tab-pro:is(body.sd-klar *) .mxg{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding:20px 0 0}
+#tab-pro:is(body.sd-klar *) .dp-sidebar{border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0}
+#tab-pro:is(body.sd-klar *) .dp-main{border:0;border-radius:0;background:transparent}
+#tab-pro:is(body.sd-klar *) .dp-empty,#tab-pro:is(body.sd-klar *) .pl-schritte>div{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .sc-such{border:0;border-bottom:1px solid #52525b;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .sc-such:focus-within{border-bottom-color:#fafafa}
+#tab-pro:is(body.sd-klar *) .sc-tile{border:0;border-bottom:1px solid #1c1c1f;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .sc-tipp{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-quiz:is(body.sd-klar *) .gw-dp,#tab-quiz:is(body.sd-klar *) .gw-dc{border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-fun:is(body.sd-klar *) .gx-leiste,#tab-fun:is(body.sd-klar *) .gr2-erg,#tab-fun:is(body.sd-klar *) .gr2-verlauf{border:0;border-radius:0;background:transparent;box-shadow:none}
+#sle-hleer:is(body.sd-klar *){border:0;background:transparent}
+@media(max-width:900px){#tab-quiz:is(body.sd-klar *) .gw-dc{border-top:1px solid #2a2a2d}}
+:is(#tab-pro,#tab-calc):is(body.sd-klar *) .cx-kopf :is(.cx-eb,h2>i){display:none}
+@media(min-width:901px){#tab-pro:is(body.sd-klar *) .sc-tgrid{column-gap:40px}}
+#tab-fun:is(body.sd-klar *) :is(.gr2-rad-huelle,.gr2-einst){border:0;border-radius:0;background:transparent;box-shadow:none}
+#tab-hist:is(body.sd-klar *) .stat-box{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none}
+
+/* Simulator */
+#tab-sim:is(body.sd-klar *) :is(.dz-top,.dz-board,.dz-jetzt){border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-sim:is(body.sd-klar *) .dz-card{border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-sim:is(body.sd-klar *) .dz-none{border:0;background:transparent;padding-left:0;padding-right:0;text-align:left}
+#tab-sim:is(body.sd-klar *) .dz-such{border:0;border-bottom:1px solid #52525b;border-radius:0;background:transparent;padding-left:0;padding-right:0}
+
+/* Damage calculator. The mobile build ships no styles for it, so the layout is set here too. */
+#tab-calc:is(body.sd-klar *) :is(.calc-brawler,.calc-top,.calc-top2,.cx-leer,.cx-schritte>div){border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-calc:is(body.sd-klar *) :is(.calc-top,.calc-top2,.cx-schritte>div){border-top:1px solid #2a2a2d}
+@media(min-width:901px){#tab-calc:is(body.sd-klar *) .calc-wrap{gap:56px}#tab-calc:is(body.sd-klar *) .cx-leer{padding-top:0}}
+@media(max-width:900px){
+#tab-calc .calc-wrap,#tab-calc .calc-side{display:flex;flex-direction:column;gap:20px}
+#tab-calc .calc-head{display:none}
+#tab-calc .calc-brawler{display:flex;align-items:center;gap:12px}
+#tab-calc .calc-bport{flex:0 0 44px;height:44px;display:grid;place-items:center;overflow:hidden}
+#tab-calc .calc-bport img{width:100%;height:100%;object-fit:cover}
+#tab-calc .calc-wrap input:not([type=checkbox]){width:100%;min-width:0;height:48px;box-sizing:border-box;padding:0 14px;border:1px solid #2a2a2d;border-radius:12px;background:#0c0c0d;color:#fafafa;font:500 16px Inter,sans-serif}
+#tab-calc .calc-top{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end;padding-top:20px}
+#tab-calc .calc-arrow{padding-bottom:13px;color:#a1a1aa}
+#tab-calc :is(.calc-f,.calc-fb){display:flex;flex-direction:column;gap:8px;min-width:0;font-size:13px;color:#a1a1aa}
+#tab-calc :is(.calc-top .calc-tog,.calc-q){grid-column:1/-1}
+#tab-calc #calc-diff{grid-column:1/-1}
+#tab-calc #calc-diff:empty{display:none}
+#tab-calc .calc-tog{display:flex;gap:4px}
+#tab-calc .calc-t{flex:1;min-height:44px;border-radius:10px;font-size:14px}
+#tab-calc .calc-top2{display:flex;flex-direction:column;gap:18px;padding-top:20px}
+#tab-calc .calc-hits{display:flex;flex-wrap:wrap;gap:6px}
+#tab-calc .calc-hb{min-width:44px;min-height:44px}
+#tab-calc .calc-range{display:flex;align-items:center;gap:10px}
+#tab-calc .calc-chk{display:flex;align-items:center;justify-content:space-between;flex-direction:row-reverse;min-height:44px;font-size:15px}
+#tab-calc .calc-chk input{width:22px;height:22px;accent-color:#fafafa}
+#tab-calc .calc-rh:empty{display:none}
+#tab-calc .calc-reset{min-height:44px}
+#tab-calc .cx-schritte>div{display:flex;align-items:center;gap:14px;padding:14px 0;font-size:15px}
+#tab-calc .cx-schritte b{flex:0 0 20px;color:#a1a1aa}
+#tab-calc .cx-bsp em{display:block;margin:20px 0 10px;font-style:normal;font-size:13px;color:#a1a1aa}
+#tab-calc .cx-bsp>div{display:grid;gap:8px}
+#tab-calc .cx-bsp button{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;font-size:16px}
+#tab-calc .cx-bsp small{margin-left:auto;font-size:13px;opacity:.7}
+#tab-calc .cx-fuss{display:none}
+}
+
+/* Scouting report, guess the map, calculator results */
+#tab-pro:is(body.sd-klar *) .scx :is(.tqh,.sc-bar){border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .sct :is(.tp-s,.tp-pod,.tp-mu,.tp-pl,.tp-map){border:0;border-radius:0;background:transparent;box-shadow:none}
+#tab-pro:is(body.sd-klar *) .sct>.tp-s{border-top:1px solid #2a2a2d;padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .sct .tp-mu{padding-left:0;padding-right:0}
+#tab-pro:is(body.sd-klar *) .sct :is(.tp-pl,.tp-map){border-top:1px solid #1c1c1f}
+#tab-quiz:is(body.sd-klar *) .gw-ms{border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+#tab-calc:is(body.sd-klar *) :is(.calc-k,.calc-list){border:0;border-top:1px solid #2a2a2d;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0;text-align:left}
+@media(max-width:900px){
+#tab-calc .calc-sum{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#tab-calc .calc-k{padding:16px 0}
+#tab-calc .calc-k b{display:block;font-size:40px;line-height:1;font-weight:600;letter-spacing:-.04em}
+#tab-calc .calc-k.gut b{color:#34d399}
+#tab-calc .calc-k.schlecht b{color:#ff5c6e}
+#tab-calc .calc-k span{display:block;margin-top:8px;font-size:13px;color:#a1a1aa}
+#tab-calc .calc-list{padding-top:20px}
+#tab-calc .calc-list h3{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:18px;font-weight:600}
+#tab-calc .calc-list h3 em{font-style:normal;font-size:14px;color:#a1a1aa}
+#tab-calc .calc-vt{margin-left:auto;display:flex;gap:4px}
+#tab-calc .calc-vb{min-height:44px;padding:0 12px}
+#tab-calc .calc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:14px 8px}
+#tab-calc .calc-g{display:flex;flex-direction:column;align-items:center;position:relative;height:auto;padding:0;gap:4px;background:transparent}
+#tab-calc .calc-gf{width:100%;aspect-ratio:1;border-radius:10px;background-size:cover;background-position:center}
+#tab-calc .calc-gm{position:absolute;top:4px;right:4px;padding:2px 6px;border-radius:6px;background:#0c0c0d;font-size:12px}
+#tab-calc .calc-gm.gut{color:#34d399}
+#tab-calc .calc-gm.schlecht{color:#ff5c6e}
+#tab-calc .calc-gn{font-size:15px;font-weight:600;color:#fafafa}
+#tab-calc .calc-gn i{font-style:normal;opacity:.6}
+#tab-calc .calc-gs{display:none}
+#tab-calc .calc-row{display:flex;align-items:center;gap:12px;min-height:56px;border-bottom:1px solid #1c1c1f}
+#tab-calc .calc-ic{flex:0 0 40px;height:40px;border-radius:8px;background-size:cover;background-position:center;font-size:0}
+#tab-calc .calc-n{flex:1;min-width:0;font-size:15px;font-weight:600}
+#tab-calc .calc-n i{display:block;font-style:normal;font-size:13px;font-weight:400;color:#a1a1aa}
+#tab-calc .calc-v{font-size:16px;font-weight:600}
+}
+
+/* Training, quests, collection, shop */
+#tab-quiz:is(body.sd-klar *) :is(.sdq-kopf2,.sdq-rg,.sdq-brett,.sdq-fuss,.sdq-karte,.sdq-qh,.sdq-qz,.sdq-guert,.sdq-pwk,.sdq-seite){border:0;border-radius:0;background:transparent;box-shadow:none}
+#tab-quiz:is(body.sd-klar *) :is(.sdq-kopf2,.sdq-brett,.sdq-karte,.sdq-fuss,.sdq-qh){padding-left:0;padding-right:0}
+#tab-quiz:is(body.sd-klar *) :is(.sdq-kopf2,.sdq-qz,.sdq-pwk){border-bottom:1px solid #2a2a2d}
+#tab-pro:is(body.sd-klar *) .sct .tp-set{border:0;border-top:1px solid #1c1c1f;border-radius:0;background:transparent;box-shadow:none}
+#tab-sim:is(body.sd-klar *) .dz-bg{border:0;border-radius:0;background:transparent;box-shadow:none;padding-left:0;padding-right:0}
+
+/* The mobile build ships no styles for these either */
+@media(max-width:900px){
+#tab-calc .calc-wrap :is(.calc-t,.calc-hb,.calc-vb,.cx-bsp button):not(#u#u#u){background:#161618!important;border:0!important;box-shadow:none!important;color:#d4d4d8!important;-webkit-text-fill-color:currentColor!important}
+#tab-calc .calc-wrap :is(.calc-t,.calc-hb,.calc-vb).on:not(#u#u#u){background:#fafafa!important;color:#0c0c0d!important}
+#tab-calc .calc-wrap :is(.calc-reset,.calc-g):not(#u#u#u){background:transparent!important;border:0!important;box-shadow:none!important;color:#fafafa!important;-webkit-text-fill-color:currentColor!important}
+#tab-calc .calc-wrap .calc-reset:not(#u#u#u){border:1px solid #2a2a2d!important;border-radius:12px}
+#tab-quiz .sdq-band{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+#tab-quiz .sdq-band .sdq-stf{position:static;transform:none}
+#tab-quiz .sdq-qh{display:flex;flex-direction:column;gap:12px;padding:16px 0}
+#tab-quiz .sdq-qh .qhl b{display:block;font-size:17px}
+#tab-quiz .sdq-qh .qhl em{display:block;margin-top:4px;font-style:normal;font-size:14px;line-height:1.45;color:#a1a1aa}
+#tab-quiz .sdq-qh .qhs{display:none}
+#tab-quiz .sdq-qbz{display:flex;align-items:center;gap:14px}
+#tab-quiz .sdq-qz{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:8px 14px;align-items:center;padding:16px 0}
+#tab-quiz .sdq-qz .qi{width:40px;height:40px;display:grid;place-items:center;border-radius:10px;background:var(--qc);color:#0c0c0d}
+#tab-quiz .sdq-qz .qi svg{width:22px;height:22px}
+#tab-quiz .sdq-qz .qt b{display:block;font-size:15px;font-weight:600}
+#tab-quiz .sdq-qz .qb{display:flex;align-items:center;gap:10px;margin-top:8px}
+#tab-quiz .sdq-qz .qb i{flex:1;height:6px;border-radius:3px;background:#232326;overflow:hidden}
+#tab-quiz .sdq-qz .qb u{display:block;height:100%;background:var(--qc)}
+#tab-quiz .sdq-qz .qb em{font-style:normal;font-size:13px;color:#a1a1aa;white-space:nowrap}
+#tab-quiz .sdq-qz .ql{grid-column:2/-1;grid-row:2;display:flex;align-items:center;gap:8px;font-size:13px}
+#tab-quiz .sdq-qz .qlt,#tab-quiz .sdq-qz:not(.geholt) .stp{display:none}
+#tab-quiz .sdq-qz .qp{grid-column:3;grid-row:1;font-size:14px;color:#a1a1aa}
+}
+@media(max-width:900px){#tab-calc .calc-both{display:none}}
+#tab-pro:is(body.sd-klar *) .sct :is(.tp-mr,.tp-cp):not(#u#u#u){border:0!important;border-bottom:1px solid #1c1c1f!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
