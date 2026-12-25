@@ -85,3 +85,15 @@ try{ localStorage.setItem("sd_stil_frage","1"); }catch(e){}
   new Direct(bau).observe(document.body,{childList:true,subtree:true}); bau();
   addEventListener("scroll",los,{passive:true}); addEventListener("resize",los);
 })();
+
+/* Simulator: it caches the "not ready" answer and never asks again, so "Loading ..." stays until the first click. Drop that answer and redraw while a loader is showing. */
+(function(){
+  var versuch=0, stand="";
+  setInterval(function(){
+    var tab=document.getElementById("tab-sim"), lader=tab&&tab.classList.contains("visible")&&tab.querySelector(".dz-laden");
+    if(!lader||typeof renderSim!=="function"||typeof _simngBanCache==="undefined"){ versuch=0; stand=""; return; }
+    var s=(tab.querySelector(".dz-jetzt-t")||lader).textContent; if(s!==stand){ stand=s; versuch=0; }
+    var feld=document.activeElement; if(++versuch>15||feld&&feld.tagName==="INPUT"&&tab.contains(feld)) return;
+    _simngBanCache=_simngRecoCache=null; renderSim();
+  },900);
+})();
