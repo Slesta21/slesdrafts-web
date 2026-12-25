@@ -91,11 +91,11 @@
 #topnav .topnav-link.sdn-main.active{background:rgba(255,255,255,.16);color:#fff}
 #topnav .sd-lang-top .sd-fl{display:none}
 #topnav .sd-sph .sd-sph-l{display:none}
-#topnav .sd-sph{width:40px;padding:0;justify-content:center}
+#topnav .sd-sph{width:40px;min-width:40px;padding:0;gap:0;justify-content:center}
 #topnav .nav-search{border-color:transparent;background:rgba(255,255,255,.07)}
 }
 @media(max-width:900px){
-#topnav{top:4px;padding-left:24px;padding-right:20px}
+#topnav{top:4px;padding-left:24px;padding-right:20px;padding-bottom:0}
 #topnav::before{inset:calc(env(safe-area-inset-top,0px) + 3px) 14px 3px;border-radius:26px}
 #topnav #sbAuthBtn,#topnav #sbAuthBtn svg,#topnav #sbAuthBtn svg *{background:transparent;color:#fafafa;stroke:#fafafa}
 }
